@@ -1,14 +1,15 @@
 
 
-const Rank =()=>{
-return(
+const Rank =(name)=>{
 
+return(
+    
    <div className="tc">
     <div className="white f3 ">
-        {'Bro your current rank is....'}
+        {`${name.name} , your current entry count is...`}
     </div>
     <div className="white f1 ">
-        {'#5'}
+        {name.entries}
     </div>
    </div>
 )
