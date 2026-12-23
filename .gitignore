@@ -3,3 +3,9 @@ node_modules/
 dist/
 build/
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+repomix-output.xml
